@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jane Doe, LMFT | Professional Counseling & Therapy</title>
+    <style>
+        :root {
+            --primary: #4A6B5D;
+            --secondary: #EAF0EC;
+            --accent: #D98A6C;
+            --text-dark: #2C3E35;
+            --text-light: #596E64;
+            --white: #FFFFFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 4rem 5%;
+            background-color: var(--secondary);
+            gap: 2rem;
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero-text h1 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 0.8rem 1.8rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #385247;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-width: 400px;
+            height: 400px;
+            background-color: #CBDCD3;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 5%;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 3rem;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            padding: 2rem;
+            background: var(--white);
+            border: 1px solid var(--secondary);
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        /* About Section */
+        .about {
+            padding: 5rem 5%;
+            background-color: var(--secondary);
+            display: flex;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 5rem 5%;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .contact p {
+            margin-bottom: 2rem;
+            color: var(--text-light);
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero, .about {
+                flex-direction: column;
+                text-align: center;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Jane Doe, LMFT</div>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>A Safe Space for Healing and Growth</h1>
+            <p>Providing compassionate, evidence-based therapy to help you navigate anxiety, relationships, and life transitions.</p>
+            <a href="#contact" class="btn">Schedule a Consultation</a>
+        </div>
+        <div class="hero-image">
+            [ Therapist Photo Placeholder ]
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Areas of Practice</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>Individual Therapy</h3>
+                <p>Personalized support to help you process trauma, manage anxiety, and overcome depression in a secure environment.</p>
+            </div>
+            <div class="service-card">
+                <h3>Couples Counseling</h3>
+                <p>Strengthen communication, resolve conflicts, and rebuild intimacy through evidence-based relationship therapy.</p>
+            </div>
+            <div class="service-card">
+                <h3>Life Transitions</h3>
+                <p>Guidance through career changes, grief, identity shifts, and significant life adjustments.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>Hello! I am a Licensed Marriage and Family Therapist (LMFT) with over 8 years of experience helping individuals and couples build resilient, meaningful lives.</p>
+            <p>My approach is integrative—drawing from Cognitive Behavioral Therapy (CBT), mindfulness practices, and person-centered care tailored to your unique needs.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Get in Touch</h2>
+        <p>Ready to take the next step? Reach out to schedule your free 15-minute phone consultation.</p>
+        <p><strong>Email:</strong> contact@janedoecounseling.com | <strong>Phone:</strong> (555) 019-2834</p>
+        <a href="mailto:contact@janedoecounseling.com" class="btn">Send a Message</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Jane Doe Counseling. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
